@@ -1,0 +1,69 @@
+:root {
+      --bg:#0f172a; /* slate-900 */
+      --panel:#111827; /* gray-900 */
+      --muted:#334155; /* slate-600 */
+      --text:#e5e7eb; /* gray-200 */
+      --accent:#22c55e; /* green-500 */
+      --accent-2:#ef4444; /* red-500 */
+      --yellow:#f59e0b;
+      --heart-color:#ff3b3b;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 800px at 70% -10%,#1f2937 0%,#0b1020 60%,#070b18 100%),var(--bg);color:var(--text)}
+    .container{max-width:1000px;margin:0 auto;padding:20px;display:grid;gap:16px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .hud{display:flex;gap:12px;align-items:center}
+    .badge{background:#1f2937;border:1px solid #26324a;padding:6px 10px;border-radius:10px;font-weight:600}
+    .badge .warn{color:var(--yellow)}
+    .badge .err{color:var(--accent-2)}
+
+    .stage-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+    @media (max-width: 900px){.stage-wrap{grid-template-columns:1fr}}
+
+    .stage{background:linear-gradient(#0b1324,#0b1324 60%,#0a0f1e), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewBox="0 0 8 8"><path fill="%230b1020" d="M0 0h8v8H0z"/><path fill="%230d152c" d="M0 7h8v1H0zM0 3h8v1H0z"/></svg>');border:1px solid #1e293b;padding:12px;border-radius:16px;position:relative;overflow:hidden;min-height:360px}
+    .panel{background:linear-gradient(145deg,#0b1222,#0f162b);border:1px solid #1e293b;border-radius:16px;padding:16px}
+
+    /* SVG scaling */
+    .svg-host{width:100%;height:100%;display:grid;place-items:center}
+    svg{width:100%;max-width:520px;height:auto}
+
+    /* Buttons */
+    .answers{display:grid;gap:10px;margin-top:10px}
+    .answers button{background:#0f1a33;border:1px solid #24304a;color:var(--text);padding:12px 14px;border-radius:12px;cursor:pointer;font-weight:600;transition:transform .08s ease, border-color .2s ease, background .2s ease}
+    .answers button:hover{transform:translateY(-1px);border-color:#3a4c75}
+    .answers button:disabled{opacity:.6;cursor:not-allowed}
+    .answers button.correct{background:#0e2a1a;border-color:#1f7a4b}
+    .answers button.wrong{background:#2a0e10;border-color:#7a1f2b}
+
+    /* Overlay endgame */
+    .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.0),rgba(0,0,0,.45));display:none;align-items:center;justify-content:center;z-index:5}
+    .overlay.show{display:flex}
+    .card{background:#0a1223;border:1px solid #1d2a46;border-radius:16px;padding:18px 20px;min-width:260px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+    .card h2{margin:0 0 8px}
+    .card p{opacity:.85;margin:0 0 12px}
+    .card .btn{display:inline-block;background:#16274a;border:1px solid #2b3f6a;color:#e5e7eb;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}
+
+    /* Guillotine animations */
+    #blade{transition:transform .45s cubic-bezier(.2,.8,.2,1); will-change: transform;}
+    .stage.lost #frame{animation:shake .30s linear 2}
+    .stage.lost #blade{animation:chop .25s ease-out 1, bounce .18s ease-in 1 .25s}
+    .stage.lost #head{animation:headFall .50s ease-in forwards .20s}
+
+    @keyframes shake{
+      0%,100%{transform:translateX(0)}
+      20%{transform:translateX(-3px)}
+      40%{transform:translateX(3px)}
+      60%{transform:translateX(-2px)}
+      80%{transform:translateX(2px)}
+    }
+    @keyframes chop{to{transform:translateY(var(--final-drop, 40px))}}
+    @keyframes bounce{from{transform:translateY(calc(var(--final-drop, 40px)))} to{transform:translateY(calc(var(--final-drop, 40px) - 10px))}}
+    @keyframes headFall{to{transform:translateY(28px) rotate(12deg)}}
+
+    /* Hearts win effect */
+    .heart{position:absolute;top:-10vh;opacity:0;font-size:18px;filter: drop-shadow(0 2px 2px rgba(0,0,0,.3));color:var(--heart-color);}
+    .stage.win .heart{animation:fall 1.9s linear infinite}
+    @keyframes fall{0%{transform:translateY(-10vh) scale(.8);opacity:0}10%{opacity:1}100%{transform:translateY(110vh) scale(1.1);opacity:0}}
+
+    /* Footer tips */
+    .tips{font-size:12px;color:#a3a3a3;margin-top:8px}

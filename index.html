@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoholic - Vietnamese Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="order-overlay.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bellefair&family=Fjalla+One&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <img src="anh1.png" alt="Restaurant interior" class="hero-image">
+        </div>
+        
+        <!-- Floating Navigation -->
+        <nav class="floating-nav">
+            <div class="nav-container">
+                <button class="hamburger-menu" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="contactus.html" class="nav-link">Contact Us</a>
+                    <a href="game.html" class="nav-link">Game</a>
+                </div>
+                <div class="nav-controls">
+                    <button class="cta-btn">Reserve a Table</button>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">ABOUT</h2>
+            <div class="about-content">
+                <p>Welcome to Phoholic, where authentic Vietnamese flavors meet modern dining experience. Our passion for traditional Vietnamese cuisine drives us to serve the finest phở and Vietnamese dishes, prepared with fresh ingredients and time-honored recipes.</p>
+                <p>Founded with a vision to bring the authentic taste of Vietnam to food lovers everywhere, Phoholic has become a beloved destination for those seeking genuine Vietnamese culinary experiences.</p>
+                <a href="about.html" class="see-more-link">see more here</a>
+            </div>
+        </div>
+    </section>
+
+     <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">MENU</h2>
+
+            <div class="food-grid menu-category-grid">
+                <div class="menu-category-card" data-category="appetizers">
+                    <img src="menu/cart1.png" alt="Appetizers" class="category-image">
+                    <div class="category-label">Appetizers</div>
+                </div>
+
+                <div class="menu-category-card" data-category="sandwiches">
+                    <img src="menu/cart2.png" alt="Vietnamese Sandwiches" class="category-image">
+                    <div class="category-label">Vietnamese Sandwiches</div>
+                </div>
+
+                <div class="menu-category-card" data-category="pho">
+                    <img src="menu/cart3.png" alt="Pho" class="category-image">
+                    <div class="category-label">Pho</div>
+                </div>
+
+                <div class="menu-category-card" data-category="rice">
+                    <img src="menu/cart4.png" alt="Rice Platters" class="category-image">
+                    <div class="category-label">Rice Platters</div>
+                </div>
+
+                <div class="menu-category-card" data-category="dishes">
+                    <img src="menu/cart5.png" alt="Authentic Vietnamese Dishes" class="category-image">
+                    <div class="category-label">Authentic Vietnamese Dishes</div>
+                </div>
+
+                <div class="menu-category-card" data-category="desserts">
+                    <img src="menu/cart6.png" alt="Desserts" class="category-image">
+                    <div class="category-label">Desserts</div>
+                </div>
+            </div>
+            <a href="menu.html" class="see-more-link menu-see-more">see more here</a>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2 class="section-title">VIDEOS</h2>
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-container">
+                        <video controls poster="anh1.jpg" class="video-player">
+                            <source src="video.mov" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <a href="#" class="video-caption" aria-label="Play restaurant introduction video">first impression</a>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe 
+                            src="https://www.youtube.com/embed/qtxAIyFwo4g?si=dvO44lZuLP8ZFgIR&rel=0" 
+                            title="Restaurant YouTube Video"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen
+                            class="youtube-iframe">
+                        </iframe>
+                    </div>
+                    <a href="https://youtu.be/qtxAIyFwo4g?si=dvO44lZuLP8ZFgIR" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="video-caption" 
+                       aria-label="Open YouTube: know more about us">know more about us</a>
+                </div>
+            </div>
+            <a href="about.html" class="see-more-link">see more here</a>
+        </div>
+    </section>
+
+    <!-- Game Section -->
+    <section class="game-section" id="game">
+        <div class="container">
+            <h2 class="section-title">GAME</h2>
+            <div class="game-content">
+                <p>🚨 URGENT! SAVE YOUR BULLDOG! 🚨</p>
+                <P>Our poor Bulldog hero has been CAUGHT RED-HANDED in the act of 'dining and dashing'! Now, he's strapped into the terrifying 'Consequence Contraption'—a device of ultimate, culinary justice ready to seal his fate. Can YOU outsmart the notoriously harsh Food Council, crack the cryptic gastronomic riddles, and liberate our famished friend? EVERY SECOND COUNTS! Bulldog's destiny is entirely in your hands. THE TIMER IS TICKING! PLAY NOW before it's too late!</P>
+                <a href="game.html" class="help-link game-help-link">Help him now</a>
+                <img src="game.png" alt="Game" class="game-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="booking">
+        <div class="booking-background">
+            <img src="anh3.png" alt="Restaurant ambiance" class="booking-bg-image">
+        </div>
+        <div class="container">
+            <div class="booking-card">
+                <h2 class="booking-title">BOOK A TABLE ONLINE</h2>
+                <p class="booking-subtitle">Please book at least 1 hour in advance. For urgent reservations, call our support line.</p>
+                
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Mobile Phone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth *</label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="gender">Gender *</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select Gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="prefer-not-to-say">Prefer not to say</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="area">Area *</label>
+                            <select id="area" name="area" required>
+                                <option value="">Select Area</option>
+                                <option value="london-road">London Road</option>
+                                <option value="central-entrance">Central Entrance</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="reservationDate">Reservation Date *</label>
+                            <input type="date" id="reservationDate" name="reservationDate" required>
+                        </div>
+                        <div class="form-group time-group">
+                            <label>Time *</label>
+                            <div class="time-inputs">
+                                <select id="timeHour" name="timeHour" required>
+                                    <option value="">Hour</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                    <option value="11">11</option>
+                                    <option value="12">12</option>
+                                    <option value="13">13</option>
+                                    <option value="14">14</option>
+                                    <option value="15">15</option>
+                                    <option value="16">16</option>
+                                    <option value="17">17</option>
+                                    <option value="18">18</option>
+                                    <option value="19">19</option>
+                                    <option value="20">20</option>
+                                    <option value="21">21</option>
+                                </select>
+                                <select id="timeMinute" name="timeMinute" required>
+                                    <option value="">Minute</option>
+                                    <option value="00">00</option>
+                                    <option value="15">15</option>
+                                    <option value="30">30</option>
+                                    <option value="45">45</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="partySize">Party Size *</label>
+                            <input type="number" id="partySize" name="partySize" min="1" max="20" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message / Special Requests</label>
+                            <textarea id="message" name="message" rows="3"></textarea>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">RESERVE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <img src="logo.png" alt="Phoholic Logo" class="footer-logo">
+                    <h3 class="footer-title">Contact Information</h3>
+                    <div class="contact-info">
+                        <p>Kiosk 01, CT4A-X2, Hanoi, Vietnam</p>
+                        <p>+1 (xxx) xxx-xxxx</p>
+                        <p>info@phoholic.com</p>
+                        <p>phoholic.com</p>
+                    </div>
+                </div>
+                
+                <div class="footer-right">
+                    <div class="social-icons">
+                        <a href="#" class="social-link" aria-label="Visit our Facebook page">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Visit our Instagram page">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Visit our YouTube channel">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Visit our TikTok page">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Phoholic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="order-overlay.js"></script>
+</body>
+</html>
